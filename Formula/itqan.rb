@@ -3,28 +3,28 @@
 class Itqan < Formula
   desc "Install and pin Itqan Quranic assets in your project"
   homepage "https://github.com/Itqan-community/itqan-cli"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.8.0/itqan-0.8.0-macos-arm64"
-      sha256 "4ff060ebb9dcd9b8c53eb17eeb7b818fdbfce6493421ec327468902c0f95ae62"
+      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.9.0/itqan-0.9.0-macos-arm64"
+      sha256 "377f6ec399de4845463f0616d7806dfd0fa5da7071c8e4e62a0ccf5c2f550fe0"
     end
     on_intel do
-      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.8.0/itqan-0.8.0-macos-x86_64"
-      sha256 "65a054b83bb794de256d9b135a427d549272a23385a5c78b34eac57a6916c6d9"
+      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.9.0/itqan-0.9.0-macos-x86_64"
+      sha256 "8500ed33a296cdbf6c911406bc5d468d44c74c15553535cb49e3397d277a8564"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.8.0/itqan-0.8.0-linux-arm64"
-      sha256 "c7e4fc69daffbcb5b248c81921c5b353019652c25fc0acae2469864441976ca1"
+      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.9.0/itqan-0.9.0-linux-arm64"
+      sha256 "08e6b1d1225cfd0801ebcfe2996ef739fa6d88e0e71fd0167f59507014210272"
     end
     on_intel do
-      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.8.0/itqan-0.8.0-linux-x86_64"
-      sha256 "fbac137bd67336f1464f4f5b8235b491f3a9713ab69e496a968cbb94a67058dd"
+      url "https://github.com/Itqan-community/itqan-cli/releases/download/v0.9.0/itqan-0.9.0-linux-x86_64"
+      sha256 "513e671d671b30495e157923684b577dca4d74cb93aa8dd879f2b4b4b39ce058"
     end
   end
 
