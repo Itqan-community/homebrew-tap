@@ -3,28 +3,28 @@
 class QuranPm < Formula
   desc "Quran package manager: install and pin Quranic assets in your project"
   homepage "https://github.com/Itqan-community/quran-pm"
-  version "0.11.0"
+  version "0.12.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.11.0/quran-pm-0.11.0-macos-arm64"
-      sha256 "6ad2db6cf612ccb9ef9af8f2ac65e437763135c75776618ea58393db320ae48b"
+      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.12.0/quran-pm-0.12.0-macos-arm64"
+      sha256 "7dc2a520b16c1ea2c1c713da5958db810cc7a511c8b12eb1740ee094e2310802"
     end
     on_intel do
-      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.11.0/quran-pm-0.11.0-macos-x86_64"
-      sha256 "4f7dae1273ca8c76d75dd888ee1421c6b4b622d8ee91356d8581240654fb582e"
+      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.12.0/quran-pm-0.12.0-macos-x86_64"
+      sha256 "89dcf621f0ebef5d25f33c65a4c69ee25c34b16e8bf08ae164ca48368c96ee44"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.11.0/quran-pm-0.11.0-linux-arm64"
-      sha256 "6523741bc5fb0b8483d7a74e7602f4a4d444c19945fbc7cef85de0d14a0a7cd5"
+      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.12.0/quran-pm-0.12.0-linux-arm64"
+      sha256 "da56089236d665c5d89b823334c754c6f4ad3b43af3e85f905a2cb2124ceb4cf"
     end
     on_intel do
-      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.11.0/quran-pm-0.11.0-linux-x86_64"
-      sha256 "b17a2dd550252a7da0b805e602444c46ca1a4760f8246cf1b00915192ae56f43"
+      url "https://github.com/Itqan-community/quran-pm/releases/download/v0.12.0/quran-pm-0.12.0-linux-x86_64"
+      sha256 "67c171fa7025dbde9ebffe6c22a67cc3ecae4e41199e666a1f21e9dcc5754a49"
     end
   end
 
